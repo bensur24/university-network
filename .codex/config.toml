@@ -1,0 +1,4 @@
+# Project-level Codex settings for the installed Codex CLI.
+[agents]
+enabled = true
+max_threads = 4
